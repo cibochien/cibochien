@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-https://cibochien.github.io/ai-kitchen/
+https://cibochien.github.io/cibo-supernova/
 
 <!--
 **cibochien/cibochien** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
